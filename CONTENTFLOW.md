@@ -1,0 +1,3 @@
+# ContentFlow
+
+Artikel terbit disimpan di `content/articles/` (Markdown terbatas: paragraf dan heading ##, metadata JSON satu baris di antara delimiter). Draft AI sebaiknya disimpan di luar repo publik sampai disetujui. Salin format artikel yang ada, gunakan slug unik, tanggal publikasi nyata, dan tautan layanan valid. Jalankan `node scripts/build-blog.cjs` dari root, review HTML dan sitemap, lalu commit hasilnya bersama sumber. Jangan ubah URL yang sudah terbit tanpa pengalihan. Jangan publikasikan klaim klien atau harga tanpa persetujuan. Setelah merge, kirim sitemap di Google Search Console dan monitor indexing serta kueri. AI scheduling dan Search Console belum terhubung.
